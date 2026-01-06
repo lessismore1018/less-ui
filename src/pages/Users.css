@@ -1,0 +1,29 @@
+.users {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-lg);
+}
+
+.users-header {
+  margin-bottom: var(--spacing-sm);
+}
+
+.users-actions {
+  display: flex;
+  gap: var(--spacing-md);
+  align-items: center;
+}
+
+.search-input {
+  max-width: 300px;
+}
+
+.users-actions .btn {
+  white-space: nowrap;
+}
+
+.table .btn {
+  padding: var(--spacing-xs) var(--spacing-sm);
+  font-size: var(--font-size-xs);
+  margin-right: var(--spacing-xs);
+}
